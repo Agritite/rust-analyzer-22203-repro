@@ -1,0 +1,14 @@
+[package]
+name = "rust-analyzer-22203-repro"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+napi = { version = "3.8.5", default-features = false }
+napi-derive = "3.5.4"
+
+[build-dependencies]
+napi-build = "2.3.1"
